@@ -11,7 +11,29 @@
     "check": "npm run generate && node scripts/validate.mjs && git diff --exit-code -- data/"
   },
   "engines": {
-    "node": "^22.19.0 || >=24.9.0"
+    "node": "^22.19.0 || >=24.9.0",
+    "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
   },
-  "author": "PerryLink contributors"
+  "author": "PerryLink contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/dsh-research-bench.git"
+  },
+  "files": [
+    "data",
+    "rubric",
+    "schema",
+    "scripts/*.mjs",
+    "docs/assets/*",
+    "DATASET-CARD.md",
+    "CHANGELOG.md",
+    "README.md",
+    "README-zh.md",
+    "README-es.md",
+    "README-pt.md",
+    "README-hi.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE"
+  ]
 }
