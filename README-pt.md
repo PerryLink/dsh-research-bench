@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-research-bench-hero-en-dark.webp">
-  <img src="docs/assets/dsh-research-bench-hero-en-light.webp" width="100%" alt="dsh-research-bench: oito conjuntos de benchmark congelados com suas contagens de casos e rótulos — citations 100 em 8 categorias, stats 30 com 10 casos consistentes e 20 inconsistentes, claims 50, claims-heldout 50 fixado por hash — mais os campos de SUMMARY.json e o contrato de pontuação à direita: existência, campos, aviso de atualização, taxa de falsos positivos limpa e correspondência exata">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-hero-en-light.webp" width="100%" alt="dsh-research-bench: oito conjuntos de benchmark congelados com suas contagens de casos e rótulos — citations 100 em 8 categorias, stats 30 com 10 casos consistentes e 20 inconsistentes, claims 50, claims-heldout 50 fixado por hash — mais os campos de SUMMARY.json e o contrato de pontuação à direita: existência, campos, aviso de atualização, taxa de falsos positivos limpa e correspondência exata">
 </picture>
 
 # dsh-research-bench
@@ -31,8 +31,8 @@ Cada plugin da família afirma *verificar* algo. Uma afirmação sem medição �
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-research-bench-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-research-bench-flow-v5-light.svg" width="100%" alt="dsh-research-bench estrutura: o gerador determinístico congela cases.jsonl e SUMMARY.json por conjunto, validate.mjs verifica contagens, categorias, espaço de rótulos e concordância com o SUMMARY no CI, e um adaptador de plugin pontua cada caso a partir de seus fixtures de provedor congelados, gerando uma previsão por caso e métricas de média micro; os rótulos vêm da rubrica do gerador e uma divergência é um achado a revisar">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-light.svg" width="100%" alt="dsh-research-bench estrutura: o gerador determinístico congela cases.jsonl e SUMMARY.json por conjunto, validate.mjs verifica contagens, categorias, espaço de rótulos e concordância com o SUMMARY no CI, e um adaptador de plugin pontua cada caso a partir de seus fixtures de provedor congelados, gerando uma previsão por caso e métricas de média micro; os rótulos vêm da rubrica do gerador e uma divergência é um achado a revisar">
 </picture>
 
 *Estrutura: congelar → validar → pontuar. Entram `cases.jsonl` e os fixtures de provedor congelados; saem uma previsão por caso (`exists`, `mismatch_fields`, `update_notice`) e métricas de média micro. Os rótulos vêm da rubrica do gerador, nunca de um plugin, e todo número publicado deve indicar a versão do conjunto de dados e o comando que o produziu.*
@@ -140,7 +140,7 @@ Um README de plugin deve reportar tudo o que está acima (ou declarar explicitam
 
 ## Reproduzir
 
-![dsh-research-bench: uma execução real do gerador — citations 100 casos em 8 categorias, stats 30 com 10 vereditos consistentes e 20 inconsistentes, o sha256 congelado de claims-heldout, manuscripts 135 presentes / 5 rótulos ausentes e seis códigos de gap de repro — seguida da linha real de saída 0 do validador](docs/assets/dsh-research-bench-demo.gif)
+![dsh-research-bench: uma execução real do gerador — citations 100 casos em 8 categorias, stats 30 com 10 vereditos consistentes e 20 inconsistentes, o sha256 congelado de claims-heldout, manuscripts 135 presentes / 5 rótulos ausentes e seis códigos de gap de repro — seguida da linha real de saída 0 do validador](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *Animado: stdout real. Acima, o gerador (`npm run generate`, executado com `--silent` para remover o banner do npm); abaixo, o validador (`node scripts/validate.mjs`), quebrado com `fold` para o terminal. Ambos reexecutados em 2026-11-21; a regeneração deixou `git status` limpo.*
 

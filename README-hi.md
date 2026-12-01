@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-research-bench-hero-en-dark.webp">
-  <img src="docs/assets/dsh-research-bench-hero-en-light.webp" width="100%" alt="dsh-research-bench: आठ फ़्रोज़न बेंचमार्क डेटासेट, उनके केस और लेबल — citations 100, 8 श्रेणियों में; stats 30 (10 संगत, 20 असंगत); claims 50; claims-heldout 50, hash-पिन किया हुआ — साथ में SUMMARY.json फ़ील्ड और दाईं ओर स्कोरिंग कॉन्ट्रैक्ट: existence, fields, update notice, clean false-positive rate और exact match">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-hero-en-light.webp" width="100%" alt="dsh-research-bench: आठ फ़्रोज़न बेंचमार्क डेटासेट, उनके केस और लेबल — citations 100, 8 श्रेणियों में; stats 30 (10 संगत, 20 असंगत); claims 50; claims-heldout 50, hash-पिन किया हुआ — साथ में SUMMARY.json फ़ील्ड और दाईं ओर स्कोरिंग कॉन्ट्रैक्ट: existence, fields, update notice, clean false-positive rate और exact match">
 </picture>
 
 # dsh-research-bench
@@ -31,8 +31,8 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-research-bench-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-research-bench-flow-v5-light.svg" width="100%" alt="dsh-research-bench संरचना: नियतात्मक जनरेटर प्रति डेटासेट cases.jsonl और SUMMARY.json को फ़्रीज़ करता है, validate.mjs CI में गिनती, श्रेणियाँ, लेबल स्पेस और SUMMARY समझौते की जाँच करता है, और एक प्लगइन एडाप्टर केस के फ़्रोज़न प्रोवाइडर फ़िक्स्चर से प्रति-केस भविष्यवाणी और micro-औसत मेट्रिक्स निकालता है; लेबल जनरेटर के रूब्रिक से आते हैं और असहमति समीक्षा के लिए एक निष्कर्ष है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-light.svg" width="100%" alt="dsh-research-bench संरचना: नियतात्मक जनरेटर प्रति डेटासेट cases.jsonl और SUMMARY.json को फ़्रीज़ करता है, validate.mjs CI में गिनती, श्रेणियाँ, लेबल स्पेस और SUMMARY समझौते की जाँच करता है, और एक प्लगइन एडाप्टर केस के फ़्रोज़न प्रोवाइडर फ़िक्स्चर से प्रति-केस भविष्यवाणी और micro-औसत मेट्रिक्स निकालता है; लेबल जनरेटर के रूब्रिक से आते हैं और असहमति समीक्षा के लिए एक निष्कर्ष है">
 </picture>
 
 *संरचना: फ़्रीज़ → सत्यापन → स्कोर। अंदर जाते हैं `cases.jsonl` और फ़्रोज़न प्रोवाइडर फ़िक्स्चर; बाहर आते हैं प्रति-केस भविष्यवाणी (`exists`, `mismatch_fields`, `update_notice`) और micro-औसत मेट्रिक्स। लेबल जनरेटर के रूब्रिक से आते हैं, किसी प्लगइन से कभी नहीं, और हर प्रकाशित संख्या को अपना डेटासेट संस्करण और उसे उत्पन्न करने वाला कमांड बताना चाहिए।*
@@ -139,7 +139,7 @@
 
 ## पुनरुत्पादन
 
-![dsh-research-bench: जनरेटर का असली रन — citations 100 केस, 8 श्रेणियों में; stats 30 (10 संगत और 20 असंगत निर्णय); claims-heldout का फ़्रोज़न sha256; manuscripts 135 present / 5 missing लेबल; और repro के छह gap कोड — इसके बाद वैलिडेटर की असली exit-0 पंक्ति](docs/assets/dsh-research-bench-demo.gif)
+![dsh-research-bench: जनरेटर का असली रन — citations 100 केस, 8 श्रेणियों में; stats 30 (10 संगत और 20 असंगत निर्णय); claims-heldout का फ़्रोज़न sha256; manuscripts 135 present / 5 missing लेबल; और repro के छह gap कोड — इसके बाद वैलिडेटर की असली exit-0 पंक्ति](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *एनिमेटेड: असली stdout। ऊपर जनरेटर (`npm run generate`, npm बैनर हटाने के लिए `--silent` के साथ चलाया गया); नीचे वैलिडेटर (`node scripts/validate.mjs`), टर्मिनल के लिए `fold` से लपेटा गया। दोनों 2026-11-21 को फिर से चलाए गए; पुनर्जनन के बाद `git status` साफ़ रहा।*
 

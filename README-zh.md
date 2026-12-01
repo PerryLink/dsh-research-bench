@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-research-bench-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-research-bench-hero-zh-light.webp" width="100%" alt="dsh-research-bench 配图：八套冻结基准数据集及其用例数与标签——citations 100 条 / 8 类、stats 30 条（10 条一致 / 20 条不一致）、claims 50 条、claims-heldout 50 条且哈希锁定；右侧是 SUMMARY.json 字段与打分契约：存在性、字段、更新通知、干净样本误报率与整案完全一致">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-hero-zh-light.webp" width="100%" alt="dsh-research-bench 配图：八套冻结基准数据集及其用例数与标签——citations 100 条 / 8 类、stats 30 条（10 条一致 / 20 条不一致）、claims 50 条、claims-heldout 50 条且哈希锁定；右侧是 SUMMARY.json 字段与打分契约：存在性、字段、更新通知、干净样本误报率与整案完全一致">
 </picture>
 
 # dsh-research-bench
@@ -31,8 +31,8 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-research-bench-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-research-bench-flow-v5-light.svg" width="100%" alt="dsh-research-bench 结构图：确定性生成器按数据集冻结 cases.jsonl 与 SUMMARY.json，validate.mjs 在 CI 中校验计数、类别、标签空间与 SUMMARY 一致性，插件适配器用用例自带的冻结数据源 fixture 打出逐用例预测与 micro 平均指标；标签来自生成器的评分规则，不一致是需要复核的发现">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-light.svg" width="100%" alt="dsh-research-bench 结构图：确定性生成器按数据集冻结 cases.jsonl 与 SUMMARY.json，validate.mjs 在 CI 中校验计数、类别、标签空间与 SUMMARY 一致性，插件适配器用用例自带的冻结数据源 fixture 打出逐用例预测与 micro 平均指标；标签来自生成器的评分规则，不一致是需要复核的发现">
 </picture>
 
 *结构：冻结 → 校验 → 打分。输入是 `cases.jsonl` 与冻结的数据源 fixture；输出是逐用例预测（`exists`、`mismatch_fields`、`update_notice`）与 micro 平均指标。标签来自生成器的评分规则，绝不来自插件；每个公开的数字都必须写明数据集版本与产生它的命令。*
@@ -126,7 +126,7 @@
 
 ## 复现
 
-![dsh-research-bench 真实运行：生成器输出 citations 100 条 / 8 类、stats 30 条（10 条一致 / 20 条不一致）、claims-heldout 冻结的 sha256、manuscripts 135 项存在 / 5 项缺失，以及 repro 的 6 个 gap 代码；随后是校验器真实的一行 validate: ok](docs/assets/dsh-research-bench-demo.gif)
+![dsh-research-bench 真实运行：生成器输出 citations 100 条 / 8 类、stats 30 条（10 条一致 / 20 条不一致）、claims-heldout 冻结的 sha256、manuscripts 135 项存在 / 5 项缺失，以及 repro 的 6 个 gap 代码；随后是校验器真实的一行 validate: ok](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *动图是真实 stdout。上段是生成器（`npm run generate`，用 `--silent` 去掉 npm 横幅）；下段是校验器（`node scripts/validate.mjs`，用 `fold` 折行以适配终端）。两段均于 2026-11-21 复跑；重生成后 `git status` 干净。*
 
