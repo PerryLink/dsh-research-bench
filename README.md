@@ -11,6 +11,8 @@
 
 *Data + rubric + a scoring contract — not a plugin. A detector's README may only quote numbers produced by this repository.*
 
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -28,7 +30,6 @@ Every plugin in the family claims to *verify* something. A claim without a measu
 - the labels come from a **generator's rubric**, never from a plugin's output;
 - every plugin that wants to publish accuracy must ship an **adapter** that reads these files and prints a confusion matrix;
 - numbers in a plugin README must name the dataset version and the exact command.
-
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-dark.svg">
@@ -143,7 +144,6 @@ A plugin README must report all of the above (or explicitly state which it does 
 ![dsh-research-bench: a real generator run — citations 100 cases in 8 categories, stats 30 with 10 consistent and 20 inconsistent verdicts, the frozen claims-heldout sha256, manuscripts 135 present / 5 missing labels, and six repro gap codes — followed by the validator's real exit-0 line](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *Animated: real stdout. Top, the generator (`npm run generate`, run with `--silent` to drop npm's banner); bottom, the validator (`node scripts/validate.mjs`), wrapped with `fold` for the terminal. Both re-run 2026-11-21; regeneration left `git status` clean.*
-
 
 ```sh
 npm run generate        # deterministic; rewrites data/citations, data/stats, data/claims, data/claims-heldout, data/images, data/meta, data/manuscripts and data/repro

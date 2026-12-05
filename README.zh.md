@@ -11,6 +11,8 @@
 
 *数据 + 评分规则 + 打分契约 —— 不是插件。检测器的 README 只能引用由本仓库产生的数字。*
 
+最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+
 [English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -28,7 +30,6 @@
 - 标签来自**生成器的评分规则**，绝不来自插件的输出；
 - 每个想发布准确率的插件都必须附带一个**适配器**，读取这些文件并打印混淆矩阵；
 - 插件 README 中的数字必须写明数据集版本与确切命令。
-
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-dark.svg">
@@ -129,7 +130,6 @@
 ![dsh-research-bench 真实运行：生成器输出 citations 100 条 / 8 类、stats 30 条（10 条一致 / 20 条不一致）、claims-heldout 冻结的 sha256、manuscripts 135 项存在 / 5 项缺失，以及 repro 的 6 个 gap 代码；随后是校验器真实的一行 validate: ok](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *动图是真实 stdout。上段是生成器（`npm run generate`，用 `--silent` 去掉 npm 横幅）；下段是校验器（`node scripts/validate.mjs`，用 `fold` 折行以适配终端）。两段均于 2026-11-21 复跑；重生成后 `git status` 干净。*
-
 
 ```sh
 npm run generate        # 确定性；重写 data/citations、data/stats、data/claims 与 data/images

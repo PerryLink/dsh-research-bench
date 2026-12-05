@@ -11,6 +11,8 @@
 
 *Dados + rubrica + um contrato de pontuação — não é um plugin. O README de um detector só pode citar números produzidos por este repositório.*
 
+Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -28,7 +30,6 @@ Cada plugin da família afirma *verificar* algo. Uma afirmação sem medição �
 - os rótulos vêm da **rubrica do gerador**, nunca da saída de um plugin;
 - todo plugin que queira publicar acurácia precisa incluir um **adaptador** que leia esses arquivos e imprima uma matriz de confusão;
 - os números no README de um plugin devem indicar a versão do conjunto de dados e o comando exato.
-
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-dark.svg">
@@ -143,7 +144,6 @@ Um README de plugin deve reportar tudo o que está acima (ou declarar explicitam
 ![dsh-research-bench: uma execução real do gerador — citations 100 casos em 8 categorias, stats 30 com 10 vereditos consistentes e 20 inconsistentes, o sha256 congelado de claims-heldout, manuscripts 135 presentes / 5 rótulos ausentes e seis códigos de gap de repro — seguida da linha real de saída 0 do validador](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *Animado: stdout real. Acima, o gerador (`npm run generate`, executado com `--silent` para remover o banner do npm); abaixo, o validador (`node scripts/validate.mjs`), quebrado com `fold` para o terminal. Ambos reexecutados em 2026-11-21; a regeneração deixou `git status` limpo.*
-
 
 ```sh
 npm run generate        # deterministic; rewrites data/citations, data/stats, data/claims, data/claims-heldout, data/images, data/meta, data/manuscripts and data/repro

@@ -11,6 +11,8 @@
 
 *डेटा + रूब्रिक + एक स्कोरिंग कॉन्ट्रैक्ट — कोई प्लगइन नहीं। किसी डिटेक्टर का README केवल इस रिपॉज़िटरी द्वारा उत्पादित संख्याएँ उद्धृत कर सकता है।*
 
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -28,7 +30,6 @@
 - लेबल **जनरेटर के रूब्रिक** से आते हैं, किसी प्लगइन के आउटपुट से कभी नहीं;
 - हर प्लगइन जो सटीकता प्रकाशित करना चाहता है, उसे एक **एडाप्टर** देना होगा जो इन फ़ाइलों को पढ़े और confusion matrix छापे;
 - प्लगइन README में संख्याओं के साथ डेटासेट संस्करण और सटीक कमांड लिखा होना चाहिए।
-
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-dark.svg">
@@ -142,7 +143,6 @@
 ![dsh-research-bench: जनरेटर का असली रन — citations 100 केस, 8 श्रेणियों में; stats 30 (10 संगत और 20 असंगत निर्णय); claims-heldout का फ़्रोज़न sha256; manuscripts 135 present / 5 missing लेबल; और repro के छह gap कोड — इसके बाद वैलिडेटर की असली exit-0 पंक्ति](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *एनिमेटेड: असली stdout। ऊपर जनरेटर (`npm run generate`, npm बैनर हटाने के लिए `--silent` के साथ चलाया गया); नीचे वैलिडेटर (`node scripts/validate.mjs`), टर्मिनल के लिए `fold` से लपेटा गया। दोनों 2026-11-21 को फिर से चलाए गए; पुनर्जनन के बाद `git status` साफ़ रहा।*
-
 
 ```sh
 npm run generate        # deterministic; rewrites data/citations, data/stats, data/claims, data/claims-heldout, data/images, data/meta, data/manuscripts and data/repro

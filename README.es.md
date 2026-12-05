@@ -11,6 +11,8 @@
 
 *Datos + rúbrica + un contrato de puntuación — no es un plugin. El README de un detector solo puede citar números producidos por este repositorio.*
 
+Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -28,7 +30,6 @@ Cada plugin de la familia afirma *verificar* algo. Una afirmación sin medición
 - las etiquetas vienen de la **rúbrica del generador**, nunca de la salida de un plugin;
 - todo plugin que quiera publicar exactitud debe incluir un **adaptador** que lea estos archivos e imprima una matriz de confusión;
 - los números en el README de un plugin deben indicar la versión del conjunto de datos y el comando exacto.
-
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-flow-v5-dark.svg">
@@ -143,7 +144,6 @@ Un README de plugin debe reportar todo lo anterior (o indicar explícitamente qu
 ![dsh-research-bench: una ejecución real del generador — citations 100 casos en 8 categorías, stats 30 con 10 veredictos consistentes y 20 inconsistentes, el sha256 congelado de claims-heldout, manuscripts 135 presentes / 5 etiquetas ausentes y seis códigos de gap de repro — seguida de la línea real de salida 0 del validador](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *Animado: stdout real. Arriba, el generador (`npm run generate`, ejecutado con `--silent` para quitar el banner de npm); abajo, el validador (`node scripts/validate.mjs`), envuelto con `fold` para el terminal. Ambos reejecutados el 2026-11-21; la regeneración dejó `git status` limpio.*
-
 
 ```sh
 npm run generate        # deterministic; rewrites data/citations, data/stats, data/claims, data/claims-heldout, data/images, data/meta, data/manuscripts and data/repro
