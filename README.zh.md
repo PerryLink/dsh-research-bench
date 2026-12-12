@@ -11,7 +11,7 @@
 
 *数据 + 评分规则 + 打分契约 —— 不是插件。检测器的 README 只能引用由本仓库产生的数字。*
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
