@@ -140,7 +140,7 @@
 
 ## पुनरुत्पादन
 
-![dsh-research-bench: जनरेटर का असली रन — citations 100 केस, 8 श्रेणियों में; stats 30 (10 संगत और 20 असंगत निर्णय); claims-heldout का फ़्रोज़न sha256; manuscripts 135 present / 5 missing लेबल; और repro के छह gap कोड — इसके बाद वैलिडेटर की असली exit-0 पंक्ति](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
+![dsh-research-bench: जनरेटर का इलस्ट्रेटिव मॉकअप — citations 100 केस, 8 श्रेणियों में; stats 30 (10 संगत और 20 असंगत निर्णय); claims-heldout का फ़्रोज़न sha256; manuscripts 135 present / 5 missing लेबल; और repro के छह gap कोड — इसके बाद वैलिडेटर की असली exit-0 पंक्ति](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *एनिमेटेड: असली stdout। ऊपर जनरेटर (`npm run generate`, npm बैनर हटाने के लिए `--silent` के साथ चलाया गया); नीचे वैलिडेटर (`node scripts/validate.mjs`), टर्मिनल के लिए `fold` से लपेटा गया। दोनों 2026-11-21 को फिर से चलाए गए; पुनर्जनन के बाद `git status` साफ़ रहा।*
 

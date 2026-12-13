@@ -129,6 +129,8 @@
 
 ![dsh-research-bench 真实运行：生成器输出 citations 100 条 / 8 类、stats 30 条（10 条一致 / 20 条不一致）、claims-heldout 冻结的 sha256、manuscripts 135 项存在 / 5 项缺失，以及 repro 的 6 个 gap 代码；随后是校验器真实的一行 validate: ok](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
+*示意渲染（Illustrative mockup）：由真实命令输出渲染的示意帧，不是真实截图。*
+
 *动图是真实 stdout。上段是生成器（`npm run generate`，用 `--silent` 去掉 npm 横幅）；下段是校验器（`node scripts/validate.mjs`，用 `fold` 折行以适配终端）。两段均于 2026-11-21 复跑；重生成后 `git status` 干净。*
 
 ```sh

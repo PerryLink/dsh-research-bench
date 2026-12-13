@@ -141,7 +141,7 @@ Um README de plugin deve reportar tudo o que está acima (ou declarar explicitam
 
 ## Reproduzir
 
-![dsh-research-bench: uma execução real do gerador — citations 100 casos em 8 categorias, stats 30 com 10 vereditos consistentes e 20 inconsistentes, o sha256 congelado de claims-heldout, manuscripts 135 presentes / 5 rótulos ausentes e seis códigos de gap de repro — seguida da linha real de saída 0 do validador](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
+![dsh-research-bench: uma mockup ilustrativo (saída real renderizada) do gerador — citations 100 casos em 8 categorias, stats 30 com 10 vereditos consistentes e 20 inconsistentes, o sha256 congelado de claims-heldout, manuscripts 135 presentes / 5 rótulos ausentes e seis códigos de gap de repro — seguida da linha real de saída 0 do validador](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
 *Animado: stdout real. Acima, o gerador (`npm run generate`, executado com `--silent` para remover o banner do npm); abaixo, o validador (`node scripts/validate.mjs`), quebrado com `fold` para o terminal. Ambos reexecutados em 2026-11-21; a regeneração deixou `git status` limpo.*
 

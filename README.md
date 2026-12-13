@@ -143,6 +143,8 @@ A plugin README must report all of the above (or explicitly state which it does 
 
 ![dsh-research-bench: a real generator run — citations 100 cases in 8 categories, stats 30 with 10 consistent and 20 inconsistent verdicts, the frozen claims-heldout sha256, manuscripts 135 present / 5 missing labels, and six repro gap codes — followed by the validator's real exit-0 line](https://raw.githubusercontent.com/PerryLink/dsh-research-bench/main/docs/assets/dsh-research-bench-demo.gif)
 
+*Illustrative mockup — frames rendered from the real command output; not a screenshot.*
+
 *Animated: real stdout. Top, the generator (`npm run generate`, run with `--silent` to drop npm's banner); bottom, the validator (`node scripts/validate.mjs`), wrapped with `fold` for the terminal. Both re-run 2026-11-21; regeneration left `git status` clean.*
 
 ```sh
