@@ -184,7 +184,7 @@ CI runs both and fails if regeneration changes a committed file — the dataset 
 ## Compatibility
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verified 2026-12-13)
-- Node and runtime requirements: see `package.json#engines`; host contract in `docs/compatibility.md`
+- Node and runtime requirements: see `package.json#engines`
 
 
 ## Family & thanks

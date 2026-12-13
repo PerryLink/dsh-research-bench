@@ -170,7 +170,7 @@ CI 会运行这两个命令，并在重新生成会改动已提交文件时判�
 ## 兼容性
 
 - DeepSeek Harness：`dsh-v0.3.0-rc.1`（2026-12-13 验证）
-- Node 与运行时要求：见 `package.json#engines`；宿主契约见 `docs/compatibility.md`
+- Node 与运行时要求：见 `package.json#engines`
 
 
 ## 家族与致谢

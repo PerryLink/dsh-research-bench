@@ -181,7 +181,7 @@ CI दोनों चलाता है और यदि पुनर्जन
 ## संगतता
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (2026-12-13 को सत्यापित)
-- Node और रनटाइम आवश्यकताएँ: `package.json#engines` देखें; होस्ट अनुबंध `docs/compatibility.md` में
+- Node और रनटाइम आवश्यकताएँ: `package.json#engines` देखें
 
 
 ## परिवार और आभार
