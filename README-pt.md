@@ -170,6 +170,15 @@ O CI executa ambos e falha se a regeneração alterar um arquivo confirmado — 
 
 `0.x` enquanto conjuntos de dados são adicionados. A versão de um conjunto de dados (`dataset`, `version`, `total`) fica em cada `SUMMARY.json`; alterar rótulos ou casos de um conjunto congelado exige um aumento de versão e uma nota no [`CHANGELOG.md`](CHANGELOG.md).
 
+## Tabela de capacidades
+
+| O que você pergunta | O que ele verifica | O que ele não julga |
+|---|---|---|
+| Posso citar estes números de precisão como reproduzíveis? | `npm run generate` reconstrói cada conjunto de dados de forma determinística e `node scripts/validate.mjs` verifica estrutura, contagens, categorias, espaço de rótulos e concordância com `SUMMARY.json`; se a regeneração alterar um arquivo já confirmado, a CI falha | Não chama nenhum provedor real nem mede a disponibilidade do serviço: os fixtures são sintéticos, apenas imitam a forma das APIs reais e nunca devem ser apresentados como evidência sobre um artigo real |
+| Como um detector é pontuado contra a família? | O contrato de pontuação: uma predição por caso (`exists`, `mismatch_fields`, `update_notice`) e métricas de micro-média — precisão e revocação de existência, precisão / revocação / F1 de campo, precisão e revocação do aviso de atualização, taxa de falsos positivos em casos limpos e correspondência exata do caso | Não julga se o algoritmo de um detector é bom nem o ajusta; os rótulos codificam a rubrica deste repositório, então uma divergência é um achado a revisar, não automaticamente um bug |
+| Quão estáveis são os casos? Os rótulos podem mudar em silêncio? | Cada conjunto congelado leva `dataset` / `version` / `total` em `SUMMARY.json`; `claims-heldout` é fixado por sha256 e o executor se recusa a rodar se o hash mudou | Não expande nem atualiza os conjuntos sob demanda: mudar rótulos ou casos de um conjunto congelado exige subir a versão e registrar no CHANGELOG |
+| Que números posso citar? | Apenas os produzidos por este repositório, indicando a versão do conjunto e o comando exato; as ressalvas ficam registradas (claims v0.1 é uma linha de base de regressão co-desenhada; o conjunto reservado é um corte temporal do mesmo autor) | Não publica pacote npm e não é um plugin (`private: true`), nem oferece uma estimativa cega e não enviesada da precisão sobre manuscritos reais |
+
 ## Compatibilidade
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verificado em 2026-12-13)

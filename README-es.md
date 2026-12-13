@@ -170,6 +170,15 @@ CI ejecuta ambos y falla si la regeneración cambia un archivo confirmado — el
 
 `0.x` mientras se añaden conjuntos de datos. La versión de un conjunto de datos (`dataset`, `version`, `total`) vive en cada `SUMMARY.json`; cambiar etiquetas o casos de un conjunto congelado requiere subir la versión y una nota en [`CHANGELOG.md`](CHANGELOG.md).
 
+## Tabla de capacidades
+
+| Lo que preguntas | Qué comprueba | Qué no juzga |
+|---|---|---|
+| ¿Puedo citar estas cifras de precisión como reproducibles? | `npm run generate` reconstruye cada conjunto de datos de forma determinista y `node scripts/validate.mjs` comprueba estructura, recuentos, categorías, espacio de etiquetas y concordancia con `SUMMARY.json`; si la regeneración cambia un archivo ya confirmado, la CI falla | No llama a ningún proveedor real ni mide la disponibilidad del servicio: los fixtures son sintéticos, imitan la forma de las API reales y nunca deben presentarse como evidencia sobre un artículo real |
+| ¿Cómo se puntúa un detector contra la familia? | El contrato de puntuación: una predicción por caso (`exists`, `mismatch_fields`, `update_notice`) y métricas de micro-promedio — precisión y exhaustividad de existencia, precisión / exhaustividad / F1 de campo, precisión y exhaustividad del aviso de actualización, tasa de falsos positivos en casos limpios y coincidencia exacta del caso | No juzga si el algoritmo de un detector es bueno ni lo ajusta; las etiquetas codifican la rúbrica de este repositorio, así que una discrepancia es un hallazgo que revisar, no automáticamente un error |
+| ¿Qué estables son los casos? ¿Pueden cambiar las etiquetas en silencio? | Cada conjunto congelado lleva `dataset` / `version` / `total` en `SUMMARY.json`; `claims-heldout` está fijado por sha256 y su ejecutor se niega a correr si el hash cambió | No amplía ni actualiza los conjuntos a demanda: cambiar etiquetas o casos de un conjunto congelado exige subir la versión y anotarlo en el CHANGELOG |
+| ¿Qué cifras puedo citar? | Solo las producidas por este repositorio, indicando la versión del conjunto y el comando exacto; las salvedades quedan registradas (claims v0.1 es una línea base de regresión co-diseñada; el conjunto reservado es un corte temporal del mismo autor) | No publica un paquete npm y no es un plugin (`private: true`), ni ofrece una estimación ciega e insesgada de la precisión sobre manuscritos reales |
+
 ## Compatibilidad
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verificado el 2026-12-13)

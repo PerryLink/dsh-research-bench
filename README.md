@@ -172,6 +172,15 @@ CI runs both and fails if regeneration changes a committed file — the dataset 
 
 `0.x` while datasets are being added. A dataset version (`dataset`, `version`, `total`) lives in each `SUMMARY.json`; changing labels or cases for a frozen dataset requires a version bump and a note in [`CHANGELOG.md`](CHANGELOG.md).
 
+## Capability table
+
+| You ask | What it checks | What it does not judge |
+|---|---|---|
+| Can I cite these accuracy numbers as reproducible? | `npm run generate` rebuilds every dataset deterministically and `node scripts/validate.mjs` checks structure, counts, categories, label space and `SUMMARY.json` agreement; CI fails if regenerating changes a committed file | It does not call a live provider or measure service availability — the fixtures are synthetic, shaped like the real APIs, and must never be presented as evidence about a real paper |
+| How is a detector scored against the family? | The scoring contract: a per-case prediction (`exists`, `mismatch_fields`, `update_notice`) and micro-averaged metrics — existence precision/recall, field precision/recall/F1, update-notice precision/recall, clean false-positive rate, case exact match | It does not judge whether a detector's algorithm is good or tune it; the labels encode this repository's rubric, so a disagreement is a finding to review, not automatically a bug |
+| How stable are the cases, and can labels change silently? | Each frozen dataset carries `dataset` / `version` / `total` in `SUMMARY.json`; `claims-heldout` is sha256 hash-pinned and its runner refuses to run when the hash changed | It does not expand or refresh the sets on demand — changing labels or cases for a frozen dataset requires a version bump and a CHANGELOG note |
+| Which numbers am I allowed to quote? | Only numbers produced by this repository, naming the dataset version and the exact command; the caveats are recorded (claims v0.1 is a co-designed regression baseline; the held-out set is a same-author time split) | It does not publish an npm package and is not a plugin (`private: true`), and it does not provide a blind, unbiased estimate of real-manuscript accuracy |
+
 ## Compatibility
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verified 2026-12-13)

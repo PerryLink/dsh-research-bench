@@ -6,6 +6,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.8] - 2026-12-13
+
+### Changed
+
+- README: add a capability table (`## 能力表` / `## Capability table` / `## Tabla de capacidades` / `## Tabela de capacidades` / `## क्षमता तालिका`) in all five languages — reproducible datasets and the validation gate, the scoring contract and metrics, frozen versioned cases, and the numbers this repository allows to be quoted together with their caveats. No data/code change.
+
 ## [0.1.7] - 2026-12-13
 
 ### Changed
