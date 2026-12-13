@@ -7,6 +7,8 @@
 
 # dsh-research-bench
 
+Current version `0.1.9`.
+
 **Open, synthetic, frozen benchmarks for the DSH research plugin family.**
 
 *Data + rubric + a scoring contract — not a plugin. A detector's README may only quote numbers produced by this repository.*

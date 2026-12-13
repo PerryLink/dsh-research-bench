@@ -7,6 +7,8 @@
 
 # dsh-research-bench
 
+Versión actual `0.1.9`.
+
 **Benchmarks abiertos, sintéticos y congelados para la familia de plugins de investigación de DSH.**
 
 *Datos + rúbrica + un contrato de puntuación — no es un plugin. El README de un detector solo puede citar números producidos por este repositorio.*

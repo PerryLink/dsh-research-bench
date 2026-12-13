@@ -6,6 +6,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- Docs: all five READMEs now carry the "current version" line under the title (`0.1.9`, matching `package.json`). No code/API change.
+
 ## [0.1.9] - 2026-12-13
 
 ### Fixed
