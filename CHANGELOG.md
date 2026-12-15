@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+- Compatibility: accept DeepSeek Harness 0.3.x in `engines.dsh` (`<0.3.0` widened to `<0.4.0-0`); 0.2.x support unchanged.
+
 ### Fixed
 
 - Docs: all five READMEs now carry the "current version" line under the title (`0.1.9`, matching `package.json`). No code/API change.
