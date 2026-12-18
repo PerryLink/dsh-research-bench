@@ -7,13 +7,13 @@
 
 # dsh-research-bench
 
-当前版本 `0.1.9`。
+当前版本 `0.1.10`。
 
 **面向 DSH 科研插件家族的开源、合成、冻结基准。**
 
 *数据 + 评分规则 + 打分契约 —— 不是插件。检测器的 README 只能引用由本仓库产生的数字。*
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.4`（2026-12-18）。
 
 [English](README.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -171,7 +171,7 @@ CI 会运行这两个命令，并在重新生成会改动已提交文件时判�
 
 ## 兼容性
 
-- DeepSeek Harness：`dsh-v0.3.0-rc.1`（2026-12-13 验证）
+- DeepSeek Harness：`dsh-v0.3.0-rc.4`（2026-12-18 验证）
 - Node 与运行时要求：见 `package.json#engines`
 
 

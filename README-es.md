@@ -7,13 +7,13 @@
 
 # dsh-research-bench
 
-Versión actual `0.1.9`.
+Versión actual `0.1.10`.
 
 **Benchmarks abiertos, sintéticos y congelados para la familia de plugins de investigación de DSH.**
 
 *Datos + rúbrica + un contrato de puntuación — no es un plugin. El README de un detector solo puede citar números producidos por este repositorio.*
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -183,7 +183,7 @@ CI ejecuta ambos y falla si la regeneración cambia un archivo confirmado — el
 
 ## Compatibilidad
 
-- DeepSeek Harness: `dsh-v0.3.0-rc.1` (verificado el 2026-12-13)
+- DeepSeek Harness: `dsh-v0.3.0-rc.4` (verificado el 2026-12-18)
 - Requisitos de Node y runtime: ver `package.json#engines`
 
 

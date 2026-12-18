@@ -7,13 +7,13 @@
 
 # dsh-research-bench
 
-Current version `0.1.9`.
+Current version `0.1.10`.
 
 **Open, synthetic, frozen benchmarks for the DSH research plugin family.**
 
 *Data + rubric + a scoring contract — not a plugin. A detector's README may only quote numbers produced by this repository.*
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -185,7 +185,7 @@ CI runs both and fails if regeneration changes a committed file — the dataset 
 
 ## Compatibility
 
-- DeepSeek Harness: `dsh-v0.3.0-rc.1` (verified 2026-12-13)
+- DeepSeek Harness: `dsh-v0.3.0-rc.4` (verified 2026-12-18)
 - Node and runtime requirements: see `package.json#engines`
 
 
