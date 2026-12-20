@@ -7,7 +7,7 @@
 
 # dsh-research-bench
 
-Current version `0.1.10`.
+Current version `0.1.11`.
 
 **Open, synthetic, frozen benchmarks for the DSH research plugin family.**
 
