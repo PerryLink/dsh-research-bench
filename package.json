@@ -11,8 +11,8 @@
     "check": "npm run generate && node scripts/validate.mjs && git diff --exit-code -- data/"
   },
   "engines": {
-    "node": "^22.19.0 || >=24.9.0",
-    "dsh": ">=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0"
+    "node": ">=24.9.0 <25",
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
   },
   "author": "PerryLink contributors",
   "repository": {
