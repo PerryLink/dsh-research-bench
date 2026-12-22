@@ -41,7 +41,7 @@ content, no personal data.
   plugin; the `.05`/`.01` critical value maps to `p = .05`/`.01`, and each
   inconsistent case changes exactly one element.
 - **claims**: labels follow the category rules in `rubric/CLAIMS.md`. The v0.1
-  cases were written from the same rubric as `dsh-claim-check`'s rules and one
+  cases were written from the same rubric as `dsh-claim-verify`'s rules and one
   rule was corrected after a supported case failed. The resulting 1.0 scores are
   a **regression baseline, not an unbiased estimate** of real-manuscript
   accuracy; a held-out set authored without reference to the implementation is
@@ -55,7 +55,7 @@ against regeneration in CI.
 - Plugin authors measuring precision/recall before a release.
 - Reviewers checking a README's accuracy claims.
 - Regression detection when a plugin's matching logic changes.
-- The claims v0.1 set is explicitly a regression baseline for `dsh-claim-check`.
+- The claims v0.1 set is explicitly a regression baseline for `dsh-claim-verify`.
 
 ## Out-of-scope use
 
