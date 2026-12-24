@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24.9-brightgreen.svg)](package.json)
 
 <!-- automd:compat -->
-已验证于 DeepSeek Harness `dsh-v0.3.0-rc.4` · Node `>=24.9.0 <25` · 合成冻结基准数据集仓库（`private: true`）
+已验证于 DeepSeek Harness `dsh-v0.4.0-alpha.1` · Node `>=24.9.0 <25` · 合成冻结基准数据集仓库（`private: true`）
 <!-- /automd:compat -->
 
 ## 简介
@@ -53,7 +53,7 @@ npm run check
 ## 兼容性
 
 - **Node.js**：`>=24.9.0 <25`（仅 ESM）。
-- **对应 DSH 插件家族**：`>=0.3.0-rc.4 <0.4.0-0`（已验证于 `dsh-v0.3.0-rc.4`）。
+- **对应 DSH 插件家族**：`>=0.4.0-alpha.1 <0.5.0-0`（已验证于 `dsh-v0.4.0-alpha.1`）。
 
 ## 扩展与进阶
 

@@ -5,7 +5,7 @@ English | [简体中文](README-zh.md)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24.9-brightgreen.svg)](package.json)
 
 <!-- automd:compat -->
-Verified on DeepSeek Harness `dsh-v0.3.0-rc.4` · Node `>=24.9.0 <25` · Synthetic frozen benchmark repository (`private: true`)
+Verified on DeepSeek Harness `dsh-v0.4.0-alpha.1` · Node `>=24.9.0 <25` · Synthetic frozen benchmark repository (`private: true`)
 <!-- /automd:compat -->
 
 ## Overview
@@ -53,7 +53,7 @@ See [docs/configuration.md](docs/configuration.md) for the dataset inventory, va
 ## Compatibility
 
 - **Node.js**: `>=24.9.0 <25` (ESM only).
-- **Target DSH plugin family**: `>=0.3.0-rc.4 <0.4.0-0` (verified on `dsh-v0.3.0-rc.4`).
+- **Target DSH plugin family**: `>=0.4.0-alpha.1 <0.5.0-0` (verified on `dsh-v0.4.0-alpha.1`).
 
 ## Extensions & Advanced Usage
 

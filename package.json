@@ -1,6 +1,6 @@
 {
   "name": "dsh-research-bench",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "private": true,
   "description": "Open, synthetic, frozen benchmark datasets, rubrics, and scoring contracts for the PerryLink DSH research plugin family: citation verification, claim support, statistical consistency, reproducibility audits, manuscript checks, meta-analysis, and figure reuse.",
   "type": "module",
@@ -12,7 +12,7 @@
   },
   "engines": {
     "node": ">=24.9.0 <25",
-    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
   },
   "author": "PerryLink contributors",
   "repository": {
