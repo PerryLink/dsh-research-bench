@@ -53,7 +53,7 @@ Consulte [docs/configuration.md](docs/configuration.md) para o inventário de co
 ## Compatibilidade
 
 - **Node.js**: `>=24.9.0 <25` (somente ESM).
-- **Família de plugins DSH de destino**: `>=0.3.0-rc.4 <0.4.0-0` (verificado em `dsh-v0.3.0-rc.4`).
+- **Família de plugins DSH de destino**: `>=0.3.0-rc.4 <0.5.0-0` (verificado em `dsh-v0.3.0-rc.4`).
 
 ## Extensões e uso avançado
 

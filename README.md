@@ -53,7 +53,7 @@ See [docs/configuration.md](docs/configuration.md) for the dataset inventory, va
 ## Compatibility
 
 - **Node.js**: `>=24.9.0 <25` (ESM only).
-- **Target DSH plugin family**: `>=0.3.0-rc.4 <0.4.0-0` (verified on `dsh-v0.3.0-rc.4`).
+- **Target DSH plugin family**: `>=0.3.0-rc.4 <0.5.0-0` (verified on `dsh-v0.3.0-rc.4`).
 
 ## Extensions & Advanced Usage
 

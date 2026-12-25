@@ -53,7 +53,7 @@ Consulta [docs/configuration.md](docs/configuration.md) para ver el inventario d
 ## Compatibilidad
 
 - **Node.js**: `>=24.9.0 <25` (solo ESM).
-- **Familia de complementos DSH objetivo**: `>=0.3.0-rc.4 <0.4.0-0` (verificado en `dsh-v0.3.0-rc.4`).
+- **Familia de complementos DSH objetivo**: `>=0.3.0-rc.4 <0.5.0-0` (verificado en `dsh-v0.3.0-rc.4`).
 
 ## Extensiones y uso avanzado
 
