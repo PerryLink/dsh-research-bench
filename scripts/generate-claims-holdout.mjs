@@ -241,7 +241,7 @@ if (existsSync(summaryPath)) {
   const existingSummary = JSON.parse(readFileSync(summaryPath, 'utf8'))
   if (existingSummary.frozen === true) {
     if (!existsSync(casesPath)) fail('SUMMARY.json is frozen but data/claims-heldout/cases.jsonl is missing')
-    const existingCasesText = readFileSync(casesPath, 'utf8')
+    const existingCasesText = readFileSync(casesPath, 'utf8').replace(/\r\n/g, '\n')
     const existingSha256 = sha256(existingCasesText)
     if (existingSummary.caseSha256 !== existingSha256) {
       fail('frozen SUMMARY.json hash does not match cases.jsonl; restore the frozen cases or use --refreeze deliberately')
